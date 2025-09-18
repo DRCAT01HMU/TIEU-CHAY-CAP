@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cẩm Nang Toàn Diện Về Tiêu Chảy Cấp Ở Trẻ Em</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+        }
+        .table-container {
+            overflow-x: auto;
+        }
+        .content-section {
+            scroll-margin-top: 80px; /* Offset for sticky header */
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        .watermark-container {
+            position: relative;
+            overflow: hidden;
+        }
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-30deg);
+            font-size: 5rem; /* Adjusted size */
+            font-weight: 800; /* extra bold */
+            color: rgba(107, 114, 128, 0.2); /* Gray-500 at 20% opacity */
+            pointer-events: none; /* allows clicking through */
+            white-space: nowrap;
+            z-index: 10;
+        }
+        @media (min-width: 768px) {
+            .watermark {
+                font-size: 8rem;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-50 to-indigo-100 shadow-md">
+        <div class="container mx-auto px-4 py-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-center bg-gradient-to-r from-blue-600 to-indigo-700 text-transparent bg-clip-text">Cẩm Nang Toàn Diện Về Tiêu Chảy Cấp Ở Trẻ Em</h1>
+            <p class="text-center text-gray-600 mt-2">Tài liệu tham khảo chi tiết dành cho nhân viên y tế và sinh viên y khoa.</p>
+        </div>
+    </header>
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky-nav bg-blue-600/95 backdrop-blur-sm shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center items-center space-x-2 sm:space-x-4 md:space-x-6 py-3 overflow-x-auto whitespace-nowrap">
+                <a href="#dinh-nghia" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Định nghĩa</a>
+                <a href="#dich-te" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Dịch tễ</a>
+                <a href="#nguyen-nhan" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Nguyên nhân</a>
+                <a href="#benh-sinh" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Bệnh sinh</a>
+                <a href="#chan-doan" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Chẩn đoán</a>
+                <a href="#dieu-tri" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Điều trị</a>
+                <a href="#phong-benh" class="text-white font-semibold hover:text-blue-200 transition-colors text-sm sm:text-base">Phòng bệnh</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 md:py-12">
+        
+        <!-- 1. Định nghĩa -->
+        <section id="dinh-nghia" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v11.494m-9-5.747h18" /></svg>
+                1. Định nghĩa
+            </h2>
+            <div class="watermark-container bg-white rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl">
+                <div class="watermark">TEAMDRCAT</div>
+                <div class="table-container">
+                    <table class="w-full text-sm md:text-base relative z-20">
+                        <thead class="bg-blue-100">
+                            <tr>
+                                <th class="p-4 text-left font-semibold text-blue-800 w-1/4 rounded-tl-xl">Hạng mục</th>
+                                <th class="p-4 text-left font-semibold text-blue-800 rounded-tr-xl">Chi tiết Lý thuyết</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Tiêu chảy</td>
+                                <td class="p-4">Là đi ngoài phân lỏng hoặc tóe nước <strong class="font-semibold text-blue-700">trên 3 lần một ngày</strong>.</td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Đợt tiêu chảy</td>
+                                <td class="p-4">Là khoảng thời gian tính từ ngày đầu tiên bị tiêu chảy cho tới ngày mà sau đó <strong class="font-semibold text-blue-700">2 ngày (48 giờ) phân trẻ bình thường</strong>. Nếu tiêu chảy trở lại sau đó, sẽ được tính là một đợt mới.</td>
+                            </tr>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Tiêu chảy cấp (TCC)</td>
+                                <td class="p-4">Là đợt tiêu chảy khởi đầu cấp tính và kéo dài <strong class="font-semibold text-blue-700">không quá 14 ngày</strong>.</td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top rounded-bl-xl">Tiêu chảy kéo dài</td>
+                                <td class="p-4 rounded-br-xl">Là đợt tiêu chảy khởi đầu cấp tính, kéo dài <strong class="font-semibold text-blue-700">trên 14 ngày</strong>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Dịch tễ học & Yếu tố nguy cơ -->
+        <section id="dich-te" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2h10a2 2 0 002-2v-1a2 2 0 012-2h1.945M7.707 4.293l.53-.53a2 2 0 012.828 0l1.414 1.414a2 2 0 010 2.828l-5.793 5.793a2 2 0 01-2.828 0L4.293 9.707a2 2 0 010-2.828l1.414-1.414a2 2 0 012.828 0z" /></svg>
+                2. Dịch tễ học & Yếu tố nguy cơ
+            </h2>
+             <div class="watermark-container bg-white rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl">
+                <div class="watermark">TEAMDRCAT</div>
+                <div class="table-container">
+                     <table class="w-full text-sm md:text-base relative z-20">
+                        <thead class="bg-blue-100">
+                            <tr>
+                                <th class="p-4 text-left font-semibold text-blue-800 w-1/4 rounded-tl-xl">Hạng mục</th>
+                                <th class="p-4 text-left font-semibold text-blue-800 rounded-tr-xl">Chi tiết Lý thuyết</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Gánh nặng bệnh tật</td>
+                                <td class="p-4">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Là nguyên nhân gây bệnh & tử vong cao <strong class="font-semibold text-blue-700">thứ hai</strong> ở trẻ em, sau nhiễm trùng hô hấp cấp.</li>
+                                        <li>Khoảng 1.5 triệu trẻ < 5 tuổi tử vong/năm, 80% xảy ra ở trẻ < 2 tuổi.</li>
+                                        <li>Tạo ra <strong class="font-semibold text-red-600">vòng luẩn quẩn Tiêu chảy ↔ Suy dinh dưỡng</strong>.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Đường lây</td>
+                                <td class="p-4">Chủ yếu qua đường <strong class="font-semibold text-blue-700">phân - miệng</strong>: nước, thức ăn, bàn tay, đồ vật bị ô nhiễm.</td>
+                            </tr>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Yếu tố nguy cơ (Vật chủ)</td>
+                                <td class="p-4">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Tuổi:</strong> Nguy cơ cao nhất ở trẻ <strong class="font-semibold text-blue-700">6-11 tháng tuổi</strong> (giai đoạn ăn dặm, giảm miễn dịch thụ động).</li>
+                                        <li><strong class="font-semibold text-blue-700">Suy dinh dưỡng:</strong> Dễ mắc, bệnh nặng và kéo dài hơn.</li>
+                                        <li><strong class="font-semibold text-blue-700">Suy giảm miễn dịch:</strong> Sau sởi, nhiễm HIV/AIDS.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top rounded-bl-xl">Yếu tố nguy cơ (Môi trường & Tập quán)</td>
+                                <td class="p-4 rounded-br-xl">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Mùa:</strong> Vi khuẩn (mùa nóng), Virus (mùa lạnh/khô).</li>
+                                        <li><strong class="font-semibold text-blue-700">Tập quán:</strong> Bú chai, thức ăn để lâu, nguồn nước bẩn, không rửa tay, không xử lý phân hợp vệ sinh.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Nguyên nhân -->
+        <section id="nguyen-nhan" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M12 6V5m0 14v-1M9 12l-2-2m6 0l2-2m-6 6l-2 2m6 0l2 2" /></svg>
+                3. Nguyên nhân
+            </h2>
+             <div class="watermark-container bg-white rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl">
+                <div class="watermark">TEAMDRCAT</div>
+                 <div class="table-container">
+                     <table class="w-full text-sm md:text-base relative z-20">
+                        <thead class="bg-blue-100">
+                            <tr>
+                                <th class="p-4 text-left font-semibold text-blue-800 w-1/4 rounded-tl-xl">Loại tác nhân</th>
+                                <th class="p-4 text-left font-semibold text-blue-800 rounded-tr-xl">Tác nhân điển hình & Đặc điểm</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Virus (Hàng đầu)</td>
+                                <td class="p-4">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Rotavirus:</strong> Nguyên nhân <strong class="font-semibold text-red-600">chính</strong> gây TCC nặng, nhập viện ở trẻ < 2 tuổi.</li>
+                                        <li><strong class="font-semibold text-blue-700">Norovirus:</strong> Gây dịch lớn, nôn là triệu chứng nổi bật.</li>
+                                        <li>Khác: Adenovirus, Astrovirus...</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Vi khuẩn</td>
+                                <td class="p-4">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">E. coli:</strong> Nhiều type (ETEC gây tiêu chảy du lịch, EHEC/O157:H7 gây HUS...).</li>
+                                        <li><strong class="font-semibold text-blue-700">Shigella (Lỵ trực khuẩn):</strong> Gây hội chứng lỵ, có thể có biến chứng thần kinh.</li>
+                                        <li><strong class="font-semibold text-blue-700">Campylobacter jejuni:</strong> Từ gia cầm, có thể liên quan đến hội chứng Guillain-Barré.</li>
+                                        <li><strong class="font-semibold text-blue-700">Salmonella (không thương hàn):</strong> Từ gia cầm, trứng.</li>
+                                        <li><strong class="font-semibold text-blue-700">Vibrio cholerae (Tả):</strong> Gây tiêu chảy xuất tiết ồ ạt, mất nước cực nhanh.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Ký sinh trùng</td>
+                                <td class="p-4">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Giardia lamblia:</strong> Gây tiêu chảy kéo dài, phân mỡ, kém hấp thu.</li>
+                                        <li><strong class="font-semibold text-blue-700">Entamoeba histolytica (Lỵ amip):</strong> Gây lỵ, có thể gây áp xe gan.</li>
+                                        <li><strong class="font-semibold text-blue-700">Cryptosporidium:</strong> Gây tiêu chảy nặng, kéo dài ở người suy giảm miễn dịch.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top rounded-bl-xl">Nguyên nhân khác</td>
+                                <td class="p-4 rounded-br-xl">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Tiêu chảy triệu chứng:</strong> do viêm tai giữa, nhiễm trùng tiểu, viêm phổi...</li>
+                                        <li><strong class="font-semibold text-blue-700">Tiêu chảy liên quan kháng sinh:</strong> do loạn khuẩn ruột, đặc biệt do *Clostridioides difficile*.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Cơ chế bệnh sinh & Hậu quả -->
+        <section id="benh-sinh" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" /></svg>
+                4. Cơ chế bệnh sinh & Hậu quả
+            </h2>
+            <div class="watermark-container bg-white rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl">
+                <div class="watermark">TEAMDRCAT</div>
+                 <div class="table-container">
+                     <table class="w-full text-sm md:text-base relative z-20">
+                        <thead class="bg-blue-100">
+                            <tr>
+                                <th class="p-4 text-left font-semibold text-blue-800 w-1/4 rounded-tl-xl">Hạng mục</th>
+                                <th class="p-4 text-left font-semibold text-blue-800 rounded-tr-xl">Chi tiết Lý thuyết</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Tiêu chảy xuất tiết</td>
+                                <td class="p-4">Do độc tố (Tả, ETEC) kích hoạt cAMP, gây <strong class="font-semibold text-blue-700">tăng bài tiết</strong> Cl⁻, kéo theo Na⁺ và nước. Phân lỏng <strong class="font-semibold text-blue-700">toàn nước</strong>.</td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Tiêu chảy xâm nhập</td>
+                                <td class="p-4">Do vi khuẩn (Shigella) <strong class="font-semibold text-blue-700">xâm nhập và phá hủy</strong> niêm mạc ruột, gây viêm, loét. Phân có <strong class="font-semibold text-red-600">nhầy, máu</strong>.</td>
+                            </tr>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Tiêu chảy thẩm thấu</td>
+                                <td class="p-4">Do các chất không hấp thu (lactose) <strong class="font-semibold text-blue-700">kéo nước</strong> vào lòng ruột. Phân <strong class="font-semibold text-yellow-700">lỏng, chua, có bọt</strong>.</td>
+                            </tr>
+                            <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top rounded-bl-xl">Hậu quả</td>
+                                <td class="p-4 rounded-br-xl">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Mất nước:</strong> Đẳng trương (phổ biến nhất), Ưu trương (tăng Na⁺ máu), Nhược trương (giảm Na⁺ máu).</li>
+                                        <li><strong class="font-semibold text-blue-700">Nhiễm toan chuyển hóa:</strong> Do mất Bicarbonat (kiềm) qua phân.</li>
+                                        <li><strong class="font-semibold text-red-600">Hạ Kali máu:</strong> Do mất Kali qua phân, gây chướng bụng, liệt ruột, yếu cơ, rối loạn nhịp tim.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Chẩn đoán -->
+        <section id="chan-doan" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                5. Lâm sàng & Chẩn đoán
+            </h2>
+            <div class="watermark-container bg-white rounded-xl shadow-lg p-4 transition-shadow duration-300 hover:shadow-2xl">
+                <div class="watermark">TEAMDRCAT</div>
+                <div class="relative z-20">
+                    <h3 class="text-lg font-semibold text-center mb-2">Đánh giá mức độ mất nước (WHO/IMCI)</h3>
+                    <p class="text-center text-gray-600 mb-4">Dựa vào 4 dấu hiệu lâm sàng chính</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-lg text-center transform hover:scale-105 transition-transform">
+                            <p class="font-bold text-blue-800">1. Toàn trạng</p>
+                            <p class="text-sm">Tỉnh táo? Vật vã? Li bì?</p>
+                        </div>
+                        <div class="bg-indigo-50 p-4 rounded-lg text-center transform hover:scale-105 transition-transform">
+                            <p class="font-bold text-indigo-800">2. Mắt</p>
+                            <p class="text-sm">Bình thường? Trũng?</p>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg text-center transform hover:scale-105 transition-transform">
+                            <p class="font-bold text-purple-800">3. Mức độ khát</p>
+                            <p class="text-sm">Uống BT? Háo hức? Uống kém?</p>
+                        </div>
+                        <div class="bg-pink-50 p-4 rounded-lg text-center transform hover:scale-105 transition-transform">
+                            <p class="font-bold text-pink-800">4. Nếp véo da</p>
+                            <p class="text-sm">Mất nhanh? Chậm? Rất chậm?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="watermark-container bg-white rounded-xl shadow-lg mt-6 transition-shadow duration-300 hover:shadow-2xl">
+                 <div class="watermark">TEAMDRCAT</div>
+                 <div class="table-container">
+                     <table class="w-full text-sm md:text-base relative z-20">
+                         <thead class="bg-gray-100">
+                            <tr>
+                                <th class="p-4 text-left font-semibold text-gray-700 w-1/3 rounded-tl-xl">Phân loại</th>
+                                <th class="p-4 text-left font-semibold text-gray-700 w-1/3">Tiêu chuẩn</th>
+                                <th class="p-4 text-left font-semibold text-gray-700 w-1/3 rounded-tr-xl">Phác đồ điều trị</th>
+                            </tr>
+                        </thead>
+                         <tbody>
+                            <tr class="border-t">
+                                <td class="p-4 font-semibold bg-green-100 text-green-800">KHÔNG MẤT NƯỚC</td>
+                                <td class="p-4">Không đủ dấu hiệu để phân loại vào 2 nhóm dưới.</td>
+                                <td class="p-4 font-bold text-green-600 text-lg">Phác đồ A</td>
+                            </tr>
+                            <tr class="border-t">
+                                <td class="p-4 font-semibold bg-yellow-100 text-yellow-800">CÓ MẤT NƯỚC</td>
+                                <td class="p-4">Có ≥ 2 dấu hiệu: vật vã, mắt trũng, khát/háo hức, nếp véo da mất chậm.</td>
+                                <td class="p-4 font-bold text-yellow-600 text-lg">Phác đồ B</td>
+                            </tr>
+                             <tr class="border-t">
+                                <td class="p-4 font-semibold bg-red-100 text-red-800 rounded-bl-xl">MẤT NƯỚC NẶNG</td>
+                                <td class="p-4">Có ≥ 2 dấu hiệu, trong đó ít nhất 1 dấu hiệu nặng: <strong class="text-red-700">li bì, uống kém, nếp véo da mất rất chậm</strong>.</td>
+                                <td class="p-4 font-bold text-red-600 text-lg rounded-br-xl">Phác đồ C</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Điều trị -->
+        <section id="dieu-tri" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547a2 2 0 00-.547 1.806l.477 2.387a6 6 0 00.517 3.86l.158.318a6 6 0 003.86.517l2.387.477a2 2 0 001.806-.547a2 2 0 00.547-1.806l-.477-2.387a6 6 0 00-.517-3.86l-.158-.318z" /><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 10.25a2.25 2.25 0 013 0m-3 0a2.25 2.25 0 00-3 0m3 0V7.5m0 2.75v5.25m-3-5.25a2.25 2.25 0 01-3 0m3 0a2.25 2.25 0 00-3 0m3 0V4.5m0 2.75v5.25m-3-5.25a2.25 2.25 0 01-3 0m3 0a2.25 2.25 0 00-3 0m3 0v5.25m0-2.75v5.25M9 7.5a2.25 2.25 0 013 0m-3 0a2.25 2.25 0 00-3 0m3 0V4.5m0 2.75v2.75" /></svg>
+                6. Điều trị
+            </h2>
+            <!-- Phác đồ A -->
+             <div class="watermark-container bg-white border-l-8 border-green-500 rounded-xl shadow-lg p-6 mb-6 transition-all duration-300 hover:shadow-2xl hover:border-green-600">
+                <div class="watermark">TEAMDRCAT</div>
+                <div class="relative z-20">
+                    <h3 class="text-xl font-bold text-green-700 mb-4 flex items-center">Phác đồ A: Điều trị tại nhà (Không mất nước)</h3>
+                    <div class="space-y-4">
+                        <p><strong class="text-green-800">1. Uống nhiều hơn:</strong> Uống Oresol sau mỗi lần đi ngoài: 50-100ml (<2t), 100-200ml (2-10t).</p>
+                        <p><strong class="text-green-800">2. Bổ sung Kẽm:</strong> 10mg/ngày (<6th) hoặc 20mg/ngày (≥6th), uống trong 10-14 ngày.</p>
+                        <p><strong class="text-green-800">3. Tiếp tục ăn:</strong> Không kiêng khem, tiếp tục bú mẹ và ăn uống bình thường.</p>
+                        <p><strong class="text-green-800">4. Tái khám:</strong> Dặn mẹ các dấu hiệu nguy hiểm cần đưa trẻ đến viện ngay.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Phác đồ B -->
+            <div class="watermark-container bg-white border-l-8 border-yellow-500 rounded-xl shadow-lg p-6 mb-6 transition-all duration-300 hover:shadow-2xl hover:border-yellow-600">
+                <div class="watermark">TEAMDRCAT</div>
+                <div class="relative z-20">
+                    <h3 class="text-xl font-bold text-yellow-700 mb-2 flex items-center">Phác đồ B: Điều trị tại CSYT (Có mất nước)</h3>
+                    <p class="pt-4 border-t border-yellow-200">Cho uống dung dịch Oresol với liều lượng <strong class="text-2xl font-bold text-yellow-800">75 ml/kg</strong>, uống hết trong vòng <strong class="text-2xl font-bold text-yellow-800">4 giờ</strong>. Sau đó đánh giá lại.</p>
+                </div>
+            </div>
+            <!-- Phác đồ C -->
+            <div class="watermark-container bg-white border-l-8 border-red-500 rounded-xl shadow-lg p-6 mb-6 transition-all duration-300 hover:shadow-2xl hover:border-red-600">
+                 <div class="watermark">TEAMDRCAT</div>
+                 <div class="table-container relative z-20">
+                    <h3 class="text-xl font-bold text-red-700 mb-4 flex items-center">Phác đồ C: Cấp cứu tại BV (Mất nước nặng)</h3>
+                    <table class="w-full text-sm md:text-base">
+                        <thead class="bg-red-100">
+                            <tr><th class="p-3 text-left font-semibold text-red-800 rounded-t-lg" colspan="3">Truyền tĩnh mạch Ringer Lactate - Tổng liều 100 ml/kg</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t border-red-200">
+                                <td class="p-3 font-semibold w-1/4">Tuổi</td>
+                                <td class="p-3 font-semibold">Giai đoạn 1</td>
+                                <td class="p-3 font-semibold">Giai đoạn 2</td>
+                            </tr>
+                            <tr class="bg-white border-t border-red-200">
+                                <td class="p-3">Trẻ < 12 tháng</td>
+                                <td class="p-3"><strong class="text-lg text-red-700">30 ml/kg</strong> trong <strong class="text-lg text-red-700">1 giờ</strong></td>
+                                <td class="p-3"><strong class="text-lg text-red-700">70 ml/kg</strong> trong <strong class="text-lg text-red-700">5 giờ</strong></td>
+                            </tr>
+                             <tr class="border-t border-red-200">
+                                <td class="p-3 rounded-bl-lg">Trẻ ≥ 12 tháng</td>
+                                <td class="p-3"><strong class="text-lg text-red-700">30 ml/kg</strong> trong <strong class="text-lg text-red-700">30 phút</strong></td>
+                                <td class="p-3 rounded-br-lg"><strong class="text-lg text-red-700">70 ml/kg</strong> trong <strong class="text-lg text-red-700">2.5 giờ</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Phòng bệnh -->
+        <section id="phong-benh" class="content-section mb-12">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                7. Phòng bệnh
+            </h2>
+            <div class="watermark-container bg-white rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl">
+                <div class="watermark">TEAMDRCAT</div>
+                 <div class="table-container">
+                     <table class="w-full text-sm md:text-base relative z-20">
+                        <thead class="bg-blue-100">
+                            <tr>
+                                <th class="p-4 text-left font-semibold text-blue-800 w-1/4 rounded-tl-xl">Biện pháp</th>
+                                <th class="p-4 text-left font-semibold text-blue-800 rounded-tr-xl">Nội dung</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Nuôi con bằng sữa mẹ</td>
+                                <td class="p-4">Cho bú mẹ hoàn toàn trong 6 tháng đầu và tiếp tục đến 24 tháng. Sữa mẹ cung cấp kháng thể bảo vệ.</td>
+                            </tr>
+                             <tr class="bg-gray-50 border-t hover:bg-gray-100/70 transition-colors">
+                                <td class="p-4 font-semibold align-top">Vệ sinh</td>
+                                <td class="p-4">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li><strong class="font-semibold text-blue-700">Rửa tay bằng xà phòng</strong> vào các thời điểm quan trọng.</li>
+                                        <li>Sử dụng <strong class="font-semibold text-blue-700">nguồn nước sạch</strong>.</li>
+                                        <li>Sử dụng <strong class="font-semibold text-blue-700">nhà tiêu hợp vệ sinh</strong> và xử lý phân an toàn.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr class="border-t hover:bg-gray-50/70 transition-colors">
+                                <td class="p-4 font-semibold align-top rounded-bl-xl">Tiêm chủng</td>
+                                <td class="p-4 rounded-br-xl">
+                                    <ul class="list-disc pl-5 space-y-2">
+                                        <li>Uống <strong class="font-semibold text-blue-700">vắc-xin Rotavirus</strong> để phòng TCC nặng.</li>
+                                        <li>Tiêm phòng <strong class="font-semibold text-blue-700">Sởi</strong> đầy đủ.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p class="text-sm font-semibold mb-2">Dữ liệu được biên soạn và tổng hợp bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội và các hướng dẫn Y Khoa cập nhật.</p>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" class="hidden fixed bottom-5 right-5 bg-blue-600 hover:bg-blue-700 text-white rounded-full p-3 shadow-lg transition-opacity duration-300 transform hover:scale-110">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+      </svg>
+    </button>
+    
+    <script>
+      // Scroll to Top Button Logic
+      const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+      
+      window.onscroll = function() {
+        if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+          scrollToTopBtn.classList.remove('hidden');
+        } else {
+          scrollToTopBtn.classList.add('hidden');
+        }
+      };
+      
+      scrollToTopBtn.onclick = function() {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      };
+    </script>
+</body>
+</html>
+
